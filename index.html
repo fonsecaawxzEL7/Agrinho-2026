@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>AgroSustentável | Concurso Agrinho</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS Externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- INÍCIO DO HEADER -->
+    <header class="header">
+        <div class="container header-container">
+
+            <div class="logo">
+                <h1>AgroSustentável</h1>
+            </div>
+
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#praticas">Práticas Verdes</a></li>
+                    <li><a href="#calculadora">Calculadora Eco</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                </ul>
+            </nav>
+
+            <button class="menu-mobile" aria-label="Abrir menu">
+                ☰
+            </button>
+
+        </div>
+    </header>
+    <!-- FIM DO HEADER -->
+
+
+    <main>
+
+        <!-- INÍCIO DA SEÇÃO HERO -->
+        <section class="hero" id="inicio">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <span class="hero-tag">
+                        Tecnologia + Sustentabilidade
+                    </span>
+
+                    <h2>
+                        Produzir Mais, Preservar Sempre: O Futuro do Agro
+                    </h2>
+
+                    <p>
+                        A programação, os sensores inteligentes e a automação ajudam o campo a crescer sem destruir a natureza. 
+                        Com tecnologia sustentável, o agro pode produzir alimentos, economizar recursos naturais e proteger o planeta.
+                    </p>
+
+                    <a href="#calculadora" class="btn-cta">
+                        Conhecer a Calculadora Eco
+                    </a>
+                </div>
+
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1200&auto=format&fit=crop" alt="Plantação sustentável utilizando tecnologia">
+                </div>
+
+            </div>
+        </section>
+        <!-- FIM DA SEÇÃO HERO -->
+
+
+        <!-- INÍCIO DA SEÇÃO DE PRÁTICAS SUSTENTÁVEIS -->
+        <section class="praticas" id="praticas">
+            <div class="container">
+
+                <div class="section-title">
+                    <h2>Práticas Sustentáveis no Campo</h2>
+                    <p>
+                        A tecnologia transforma a agricultura em uma aliada do meio ambiente.
+                    </p>
+                </div>
+
+                <div class="cards-container">
+
+                    <article class="card">
+                        <div class="card-icon">🌱</div>
+
+                        <h3>Agricultura de Precisão</h3>
+
+                        <p>
+                            Sensores, drones e softwares analisam o solo e aplicam defensivos apenas onde é necessário, 
+                            reduzindo desperdícios e impactos ambientais.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">💧</div>
+
+                        <h3>Manejo Inteligente da Água</h3>
+
+                        <p>
+                            Sistemas automatizados controlam a irrigação com eficiência, evitando desperdício de água e 
+                            garantindo maior produtividade nas plantações.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">🌳</div>
+
+                        <h3>Crédito de Carbono e Reflorestamento</h3>
+
+                        <p>
+                            O plantio de árvores e a preservação de áreas verdes ajudam a capturar carbono da atmosfera, 
+                            contribuindo para um agro mais sustentável.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+        <!-- FIM DA SEÇÃO DE PRÁTICAS SUSTENTÁVEIS -->
+
+
+        <!-- INÍCIO DA SEÇÃO CALCULADORA ECO -->
+        <section class="calculadora" id="calculadora">
+            <div class="container">
+
+                <div class="section-title">
+                    <h2>Calculadora Eco</h2>
+
+                    <p>
+                        Descubra como pequenas mudanças tecnológicas podem gerar grandes benefícios ambientais.
+                    </p>
+                </div>
+
+                <div class="calculadora-box">
+
+                    <form class="form-calculadora">
+
+                        <div class="input-group">
+                            <label for="area">
+                                Área da plantação (hectares)
+                            </label>
+
+                            <input 
+                                type="number" 
+                                id="area" 
+                                placeholder="Ex: 120"
+                            >
+                        </div>
+
+                        <div class="input-group">
+                            <label for="agua">
+                                Redução do consumo de água (%)
+                            </label>
+
+                            <input 
+                                type="number" 
+                                id="agua" 
+                                placeholder="Ex: 30"
+                            >
+                        </div>
+
+                        <div class="input-group">
+                            <label for="carbono">
+                                Árvores plantadas
+                            </label>
+
+                            <input 
+                                type="number" 
+                                id="carbono" 
+                                placeholder="Ex: 500"
+                            >
+                        </div>
+
+                        <button type="button" class="btn-calcular">
+                            Calcular Impacto
+                        </button>
+
+                    </form>
+
+                    <div class="resultado">
+                        <h3>Resultado da Simulação</h3>
+
+                        <p>
+                            Preencha os dados acima para visualizar o impacto positivo das práticas sustentáveis.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+        <!-- FIM DA SEÇÃO CALCULADORA ECO -->
+
+
+        <!-- INÍCIO DA SEÇÃO SOBRE -->
+        <section class="sobre" id="sobre">
+            <div class="container">
+
+                <div class="section-title">
+                    <h2>Sobre o Projeto</h2>
+                </div>
+
+                <p>
+                    Este projeto foi desenvolvido para o Concurso Agrinho com o objetivo de conscientizar sobre a importância 
+                    da sustentabilidade no campo. Através da tecnologia e da programação, é possível aumentar a produtividade 
+                    agrícola sem prejudicar o meio ambiente.
+                </p>
+
+            </div>
+        </section>
+        <!-- FIM DA SEÇÃO SOBRE -->
+
+    </main>
+
+
+    <!-- INÍCIO DO FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div class="footer-info">
+                <h3>Projeto Concurso Agrinho</h3>
+
+                <p>
+                    Escola: CCM Manoel Ribas
+                </p>
+
+                <p>
+                    Alunos: Elias Fonseca Ferreira
+                </p>
+
+                <p>
+                    Ano: 2026
+                </p>
+            </div>
+
+            <div class="footer-selo">
+                <p>
+                    🌾 Programa Agrinho
+                </p>
+            </div>
+
+        </div>
+    </footer>
+    <!-- FIM DO FOOTER -->
+
+</body>
+</html>
